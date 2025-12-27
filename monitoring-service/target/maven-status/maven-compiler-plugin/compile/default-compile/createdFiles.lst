@@ -1,0 +1,8 @@
+com\beanhub\monitoring\rest\DistributorResource.class
+com\beanhub\monitoring\config\DatabaseSetup.class
+com\beanhub\monitoring\model\Distributor.class
+com\beanhub\monitoring\RestApplication.class
+com\beanhub\monitoring\repository\DistributorRepository.class
+com\beanhub\monitoring\model\SensorData.class
+com\beanhub\monitoring\repository\SensorDataRepository.class
+com\beanhub\monitoring\rest\SensorResource.class
